@@ -1,0 +1,15 @@
+# Vercel ignore file
+.next
+node_modules
+.env
+.env.local
+.env.production
+.git
+README.md
+task.md
+implementation_plan.md
+walkthrough.md
+ts_errors.txt
+add-client.js
+port-components.js
+sitemap-test

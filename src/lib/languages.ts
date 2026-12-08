@@ -1,0 +1,28 @@
+export const languageData: Record<string, { code: string; name: string; flag: string; native: string }> = {
+  english:    { code: "en", name: "English",    flag: "🇬🇧", native: "English" },
+  spanish:    { code: "es", name: "Spanish",    flag: "🇪🇸", native: "Español" },
+  french:     { code: "fr", name: "French",     flag: "🇫🇷", native: "Français" },
+  german:     { code: "de", name: "German",     flag: "🇩🇪", native: "Deutsch" },
+  italian:    { code: "it", name: "Italian",    flag: "🇮🇹", native: "Italiano" },
+  portuguese: { code: "pt", name: "Portuguese", flag: "🇵🇹", native: "Português" },
+  russian:    { code: "ru", name: "Russian",    flag: "🇷🇺", native: "Русский" },
+  japanese:   { code: "ja", name: "Japanese",   flag: "🇯🇵", native: "日本語" },
+  korean:     { code: "ko", name: "Korean",     flag: "🇰🇷", native: "한국어" },
+  chinese:    { code: "zh", name: "Chinese",    flag: "🇨🇳", native: "中文" },
+  arabic:     { code: "ar", name: "Arabic",     flag: "🇸🇦", native: "العربية" },
+  hindi:      { code: "hi", name: "Hindi",      flag: "🇮🇳", native: "हिन्दी" },
+  turkish:    { code: "tr", name: "Turkish",    flag: "🇹🇷", native: "Türkçe" },
+  polish:     { code: "pl", name: "Polish",     flag: "🇵🇱", native: "Polski" },
+  dutch:      { code: "nl", name: "Dutch",      flag: "🇳🇱", native: "Nederlands" },
+  swedish:    { code: "sv", name: "Swedish",    flag: "🇸🇪", native: "Svenska" },
+  thai:       { code: "th", name: "Thai",       flag: "🇹🇭", native: "ไทย" },
+  vietnamese: { code: "vi", name: "Vietnamese", flag: "🇻🇳", native: "Tiếng Việt" },
+  indonesian: { code: "id", name: "Indonesian", flag: "🇮🇩", native: "Bahasa Indonesia" },
+  romanian:   { code: "ro", name: "Romanian",   flag: "🇷🇴", native: "Română" },
+  czech:      { code: "cs", name: "Czech",      flag: "🇨🇿", native: "Čeština" },
+  hungarian:  { code: "hu", name: "Hungarian",  flag: "🇭🇺", native: "Magyar" },
+  greek:      { code: "el", name: "Greek",      flag: "🇬🇷", native: "Ελληνικά" },
+  finnish:    { code: "fi", name: "Finnish",    flag: "🇫🇮", native: "Suomi" },
+};
+
+export const supportedSubtitleLanguages = Object.keys(languageData);
